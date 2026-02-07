@@ -3,5 +3,5 @@ using namespace  std;
 
 int main()
 {
-    cout << "this is main version 1";
+    cout << "this is main version 2";
 }
